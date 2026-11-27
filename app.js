@@ -24,10 +24,6 @@ hero.addEventListener('pointermove',e=>{
   heroArt.style.setProperty('--art-y',`${(e.clientY-r.top-r.height/2)/r.height*8}px`);
 });
 hero.addEventListener('pointerleave',()=>{heroArt.style.setProperty('--art-x','0px');heroArt.style.setProperty('--art-y','0px')});
-const dialog=document.querySelector('#plan-dialog');
-document.querySelectorAll('.plan-select').forEach(button=>button.addEventListener('click',()=>{dialog.querySelector('#dialog-title span').textContent=button.dataset.plan;dialog.querySelector('.dialog-price').textContent=button.dataset.price;dialog.showModal()}));
-dialog.querySelector('.dialog-close').addEventListener('click',()=>dialog.close());
-dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}});
 document.querySelector('#year').textContent=new Date().getFullYear();
 
 const schedule=document.querySelector('.schedule-board');

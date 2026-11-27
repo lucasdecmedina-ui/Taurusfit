@@ -20,7 +20,8 @@ Abra `http://localhost:8080` no navegador.
 - `styles.css`: estilos e animações da página.
 - `refinements.css`: composição da abertura, botões e seções institucionais.
 - `schedule.css`: estilos da grade de aulas.
-- `app.js`: navegação, animações, seleção dos dias e apresentação dos planos.
+- `client-updates.css`: ajustes de hierarquia da abertura, vídeo e observação de matrícula.
+- `app.js`: navegação, animações e seleção dos dias.
 - `assets/`: logo, mascotes e fotografia da academia.
 
 ## Publicação
@@ -33,4 +34,8 @@ A grade inclui aulas de segunda a sábado. Os horários, modalidades e professor
 
 Planos cadastrados: Mensal de R$ 159,90, Fidelidade de R$ 139,90 e Anual em 12 parcelas de R$ 99,90.
 
-Os botões de contato apontam para o Instagram, e-mail e Google Maps da Taurus Fit.
+Os botões de contato e matrícula abrem o WhatsApp da Taurus Fit, com mensagens específicas para cada plano. Os links próprios de Instagram, e-mail e Google Maps permanecem disponíveis.
+
+O vídeo institucional fica em `assets/taurus-historia.mp4`, com uma capa em `assets/taurus-historia-poster.jpg`. Ele usa controles nativos, reprodução inline no celular e carregamento sob demanda.
+
+O plano Mensal informa a cobrança de taxa de matrícula. Nenhum valor de taxa foi informado ou incluído.
