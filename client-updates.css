@@ -10,7 +10,9 @@
 .wellness-video-slot[hidden]{display:none}
 .wellness-space-media{margin:0;border:1px solid #2e4436;border-radius:20px;overflow:hidden;background:#101912}
 .wellness-space-media video{display:block;width:100%;aspect-ratio:var(--wellness-video-ratio,16/9);max-height:640px;object-fit:contain;background:#020503}
-.wellness-space-media figcaption{padding:16px 22px;color:#b6c9bc;font-size:11px}
+.wellness-space-media figcaption{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 22px;color:#b6c9bc;font-size:11px}
+.wellness-video-status{font-size:9px;letter-spacing:.5px;border:1px solid #3c6248;color:#a5daba;padding:4px 9px;border-radius:7px;background:#1b3525}
+.wellness-video-status[hidden]{display:none}
 .plan{display:flex;flex-direction:column}
 .plan ul{flex:1}
 .plan .button{margin-top:auto}

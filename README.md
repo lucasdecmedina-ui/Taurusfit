@@ -42,6 +42,6 @@ O plano Mensal informa a cobrança de taxa de matrícula. Nenhum valor de taxa f
 
 ### Vídeo do espaço de bem-estar
 
-A seção já contém um espaço preparado para o segundo vídeo. Ele fica oculto enquanto o arquivo não estiver disponível, sem carregar mídia vazia.
+A seção exibe a prévia do segundo player, com capa provisória e a indicação "Vídeo em breve", para apresentar sua posição e dimensões ao cliente.
 
-Quando o arquivo chegar, salve-o em `assets/` e preencha `data-video-src` no elemento `#wellness-space-video` de `index.html`. A capa pode ser informada em `data-video-poster`. O player será exibido automaticamente com controles, reprodução inline e carregamento sob demanda. Para um vídeo vertical, ajuste `--wellness-video-ratio` no elemento para `9/16`.
+Quando o arquivo chegar, salve-o em `assets/` e preencha `data-video-src` no elemento `#wellness-space-video` de `index.html`. A capa pode ser informada em `data-video-poster`. A indicação de espera será removida automaticamente, preservando os controles, a reprodução inline e o carregamento sob demanda. Para um vídeo vertical, ajuste `--wellness-video-ratio` no elemento para `9/16`.
