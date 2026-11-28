@@ -9,6 +9,13 @@
 .plan{display:flex;flex-direction:column}
 .plan ul{flex:1}
 .plan .button{margin-top:auto}
+.whatsapp-float{position:fixed;right:max(24px,env(safe-area-inset-right));bottom:calc(24px + env(safe-area-inset-bottom));z-index:60;display:flex;align-items:center;justify-content:center;width:60px;height:60px;border-radius:50%;color:#fff;background:#25d366;border:1px solid #a1ffc45c;box-shadow:0 8px 28px #0006,0 0 22px #25d36624;transition:transform .25s,background .25s,box-shadow .25s}
+.whatsapp-float svg{width:35px;height:35px;flex:none}
+.whatsapp-float:hover{background:#32e778;transform:translateY(-3px);box-shadow:0 10px 30px #0007,0 0 30px #25d36642}
+.whatsapp-float:active{transform:scale(.96)}
+.whatsapp-float:focus-visible{outline:3px solid #fff;outline-offset:5px}
+@media(max-width:760px){.whatsapp-float{right:max(16px,env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));width:56px;height:56px}.whatsapp-float svg{width:33px;height:33px}}
+@media(prefers-reduced-motion:reduce){.whatsapp-float{transition:none}.whatsapp-float:hover,.whatsapp-float:active{transform:none}}
 .plan-enrollment{font-size:9px;font-weight:700;line-height:1.6;color:#b8f1cf;background:#214a313d;border:1px solid #3a7950;border-radius:8px;padding:7px 10px;margin:-9px 0 15px;align-self:flex-start}
 @media(max-width:1050px){.hero-new h1.hero-title-balanced{font-size:8vw}.history-feature{padding:30px 5%;gap:25px}.history-caption h3{font-size:40px}.history-film{max-width:260px}}
 @media(max-width:760px){.hero-new h1.hero-title-balanced{font-size:17vw;letter-spacing:-1px}.history-feature{margin-top:32px;grid-template-columns:1fr;gap:25px;padding:28px 22px;border-radius:18px}.history-caption h3{font-size:37px;margin-bottom:18px}.history-caption>p:not(.eyebrow){font-size:11px}.history-duration{margin-top:20px;font-size:7px}.history-film{width:100%;max-width:300px;border-radius:13px}.plan-enrollment{font-size:9px}}
