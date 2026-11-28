@@ -8,11 +8,16 @@
 .history-film video{display:block;width:100%;aspect-ratio:9/16;object-fit:contain;background:#020503}
 .wellness-video-slot{margin:0 0 34px}
 .wellness-video-slot[hidden]{display:none}
-.wellness-space-media{margin:0;border:1px solid #2e4436;border-radius:20px;overflow:hidden;background:#101912}
-.wellness-space-media video{display:block;width:100%;aspect-ratio:var(--wellness-video-ratio,16/9);max-height:640px;object-fit:contain;background:#020503}
-.wellness-space-media figcaption{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 22px;color:#b6c9bc;font-size:11px}
-.wellness-video-status{font-size:9px;letter-spacing:.5px;border:1px solid #3c6248;color:#a5daba;padding:4px 9px;border-radius:7px;background:#1b3525}
+.wellness-space-media{margin:0;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:34px;padding:34px 7%;border:1px solid #2e4436;border-radius:22px;overflow:hidden;background:radial-gradient(ellipse at 85% 50%,#1b3a264f,transparent 65%),#101912}
+.wellness-space-media video{display:block;width:min(100%,300px);aspect-ratio:9/16;justify-self:center;object-fit:contain;background:#020503;border:1px solid #3a5342;border-radius:16px;box-shadow:0 18px 55px #0006}
+.wellness-space-media figcaption{color:#b6c9bc}
+.wellness-space-media figcaption .eyebrow{color:var(--bright);font-size:9px;margin-bottom:25px}
+.wellness-space-media figcaption h3{font-family:var(--display);font-size:clamp(38px,4vw,58px);line-height:1.03;text-transform:uppercase;margin:0 0 24px;color:var(--text)}
+.wellness-space-media figcaption>p:not(.eyebrow){font-size:12px;line-height:1.9;max-width:320px;margin:0 0 26px;color:var(--muted)}
+.wellness-video-status{display:inline-block;font-size:9px;letter-spacing:.5px;border:1px solid #3c6248;color:#a5daba;padding:4px 9px;border-radius:7px;background:#1b3525}
 .wellness-video-status[hidden]{display:none}
+@media(max-width:1050px){.wellness-space-media{padding:30px 5%;gap:25px}.wellness-space-media video{max-width:260px}.wellness-space-media figcaption h3{font-size:40px}}
+@media(max-width:760px){.wellness-space-media{grid-template-columns:1fr;padding:28px 22px;gap:25px;border-radius:18px}.wellness-space-media video{width:100%;max-width:300px;border-radius:13px}.wellness-space-media figcaption h3{font-size:37px;margin-bottom:18px}.wellness-space-media figcaption>p:not(.eyebrow){font-size:11px;margin-bottom:20px}}
 .plan{display:flex;flex-direction:column}
 .plan ul{flex:1}
 .plan .button{margin-top:auto}

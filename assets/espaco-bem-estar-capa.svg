@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="960" viewBox="0 0 540 960">
   <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b160f"/><stop offset="1" stop-color="#1a3d29"/></linearGradient><radialGradient id="glow"><stop stop-color="#46cf8522"/><stop offset="1" stop-color="#46cf8500"/></radialGradient><pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0v60" fill="none" stroke="#8dd9ab" stroke-opacity=".05"/></pattern></defs>
-  <path fill="url(#bg)" d="M0 0h960v540H0z"/><path fill="url(#grid)" d="M0 0h960v540H0z"/><circle cx="480" cy="250" r="245" fill="url(#glow)"/>
-  <circle cx="480" cy="245" r="95" fill="none" stroke="#5adc9633"/><circle cx="480" cy="245" r="65" fill="#24553a" stroke="#55df95" stroke-width="2"/><path d="m466 219 37 26-37 26Z" fill="#e2f9e9"/>
-  <text x="480" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="4" fill="#e2f9e9">ESPAÇO DE BEM-ESTAR</text>
-  <text x="480" y="414" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" letter-spacing="3" fill="#8cb89c">TAURUS FIT</text>
+  <path fill="url(#bg)" d="M0 0h540v960H0z"/><path fill="url(#grid)" d="M0 0h540v960H0z"/><circle cx="270" cy="415" r="250" fill="url(#glow)"/>
+  <circle cx="270" cy="415" r="105" fill="none" stroke="#5adc9633"/><circle cx="270" cy="415" r="73" fill="#24553a" stroke="#55df95" stroke-width="2"/><path d="m253 386 42 29-42 29Z" fill="#e2f9e9"/>
+  <text x="270" y="580" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#e2f9e9">ESPAÇO DE BEM-ESTAR</text>
+  <text x="270" y="621" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" letter-spacing="3" fill="#8cb89c">TAURUS FIT</text>
 </svg>
