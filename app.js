@@ -52,3 +52,15 @@ dayTabs.forEach((tab,index)=>{
   });
 });
 selectDay(dayTabs[0]);
+
+// The space video remains hidden until its source file is supplied.
+const wellnessVideoSlot=document.querySelector('#wellness-space-video');
+if(wellnessVideoSlot?.dataset.videoSrc){
+  const content=document.querySelector('#wellness-space-video-template').content.cloneNode(true);
+  const video=content.querySelector('video');
+  video.src=wellnessVideoSlot.dataset.videoSrc;
+  if(wellnessVideoSlot.dataset.videoPoster)video.poster=wellnessVideoSlot.dataset.videoPoster;
+  wellnessVideoSlot.append(content);
+  wellnessVideoSlot.hidden=false;
+  updateProgress();
+}

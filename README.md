@@ -39,3 +39,9 @@ Os botões de contato e matrícula abrem o WhatsApp da Taurus Fit, com mensagens
 O vídeo institucional fica em `assets/taurus-historia.mp4`, com uma capa em `assets/taurus-historia-poster.jpg`. Ele usa controles nativos, reprodução inline no celular e carregamento sob demanda.
 
 O plano Mensal informa a cobrança de taxa de matrícula. Nenhum valor de taxa foi informado ou incluído.
+
+### Vídeo do espaço de bem-estar
+
+A seção já contém um espaço preparado para o segundo vídeo. Ele fica oculto enquanto o arquivo não estiver disponível, sem carregar mídia vazia.
+
+Quando o arquivo chegar, salve-o em `assets/` e preencha `data-video-src` no elemento `#wellness-space-video` de `index.html`. A capa pode ser informada em `data-video-poster`. O player será exibido automaticamente com controles, reprodução inline e carregamento sob demanda. Para um vídeo vertical, ajuste `--wellness-video-ratio` no elemento para `9/16`.
