@@ -42,6 +42,6 @@ O plano Mensal informa a cobrança de taxa de matrícula. Nenhum valor de taxa f
 
 ### Vídeo do espaço de bem-estar
 
-A seção exibe a prévia do segundo player em formato vertical 9:16, com capa provisória e a indicação "Vídeo em breve". O texto fica ao lado do vídeo no computador e acima dele no celular, integrado ao bloco de bem-estar.
+O vídeo enviado pelo cliente em 2 de dezembro de 2026 está em `assets/espaco-rubonne.mp4`, otimizado para 720 × 1280 em H.264/AAC, com áudio e duração integral. A capa `assets/espaco-rubonne-poster.jpg` foi extraída do próprio vídeo.
 
-Quando o arquivo chegar, salve-o em `assets/` e preencha `data-video-src` no elemento `#wellness-space-video` de `index.html`. A capa pode ser informada em `data-video-poster`. A indicação de espera será removida automaticamente, preservando os controles, a reprodução inline, o enquadramento 9:16 e o carregamento sob demanda.
+O player mantém o formato vertical 9:16, controles nativos, reprodução inline no celular e carregamento sob demanda. O texto fica ao lado do vídeo no computador e acima dele no celular, integrado ao bloco de bem-estar. A indicação "Vídeo em breve" foi removida. Para substituir o arquivo no futuro, atualize o `src` do vídeo e os atributos `data-video-src` e `data-video-poster` do elemento `#wellness-space-video` em `index.html`.

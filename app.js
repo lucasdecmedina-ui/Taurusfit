@@ -53,12 +53,13 @@ dayTabs.forEach((tab,index)=>{
 });
 selectDay(dayTabs[0]);
 
-// Show the final player position now; attach the real video when supplied.
+// Keep the wellness player source and cover configurable.
 const wellnessVideoSlot=document.querySelector('#wellness-space-video');
 if(wellnessVideoSlot?.dataset.videoSrc){
   const video=wellnessVideoSlot.querySelector('video');
-  video.src=wellnessVideoSlot.dataset.videoSrc;
+  if(video.getAttribute('src')!==wellnessVideoSlot.dataset.videoSrc)video.src=wellnessVideoSlot.dataset.videoSrc;
   if(wellnessVideoSlot.dataset.videoPoster)video.poster=wellnessVideoSlot.dataset.videoPoster;
   video.setAttribute('aria-label','Vídeo de apresentação do espaço de bem-estar da Taurus Fit');
-  wellnessVideoSlot.querySelector('.wellness-video-status').hidden=true;
+  const status=wellnessVideoSlot.querySelector('.wellness-video-status');
+  if(status)status.hidden=true;
 }
